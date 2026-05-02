@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Gestión de Biblioteca - JSON & Callbacks</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1>Gestión de Biblioteca</h1>
+
+      <section class="form-section">
+        <h3>Agregar Nuevo Libro</h3>
+        <div class="inputs">
+          <input type="text" id="titulo" placeholder="Título" />
+          <input type="text" id="autor" placeholder="Autor" />
+          <input type="text" id="genero" placeholder="Género" />
+          <button onclick="interfazAgregar()">Agregar Libro</button>
+        </div>
+      </section>
+
+      <section class="actions">
+        <button onclick="mostrarLibros()">🔄 Consultar Inventario</button>
+      </section>
+
+      <section class="console-output">
+        <h3>Consola del Sistema:</h3>
+        <div id="log-output" class="log-box">Esperando acciones...</div>
+      </section>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
